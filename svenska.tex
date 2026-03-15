@@ -1,0 +1,129 @@
+% Compile with pdfLaTeX (recommended) — UTF-8 input
+\documentclass[11pt,a4paper]{article}
+
+% --- Packages & basic setup ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[swedish]{babel}
+\usepackage[a4paper,margin=1.6cm]{geometry}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{parskip}
+
+% --- Formatting Setup ---
+\setlength{\parindent}{0pt}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+% --- List Settings (Fixed) ---
+% 'nosep' kills all vertical space. 'leftmargin=*' aligns bullets with text edge.
+\setlist{nosep, leftmargin=*, label=\textbullet}
+
+% --- Section style ---
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.5em}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% --- Helper macro for dated headings ---
+\newcommand{\entry}[3]{
+  \textbf{#1} \hfill \textit{#3}\\
+  #2\\[2pt] % Adjusted spacing slightly for visual balance
+}
+
+\begin{document}
+
+% ===== Header =====
+{\LARGE\textbf{Daniel Lai Wikström}}\\[2pt]
+\href{mailto:daniel.laiwikstrom@gmail.com}{daniel.laiwikstrom@gmail.com} \;|\; 076-612 18 13 \;|\; Norrbyvägen 56, 141 30 Huddinge\\
+\href{https://github.com/dannolaius}{GitHub} \;|\; \href{https://www.linkedin.com/in/daniel-lai-wikström-a78104126/?originalSubdomain=se}{LinkedIn}
+
+\vspace{6pt}
+\hrule
+\vspace{4pt}
+
+% ===== Utbildning =====
+\section*{Utbildning}
+\entry{KTH – Masterprogram Cybersäkerhet}{}{Aug 2023 – pågående}
+\entry{KTH – Kandidatprogram Datateknik}{}{Aug 2020 – Jun 2023}
+\entry{Sjödalsgymnasiet – Naturvetenskapligt program}{}{Aug 2017 – Jun 2020}
+
+
+\hrule
+
+
+% ===== Projekt =====
+\section*{Projekt}
+\textbf{DevOps Kurs – KTH} \hfill \textit{Aug 2024 – Nov 2024}
+\begin{itemize}
+  \item Genomförde en \href{https://github.com/KTH/devops-course/pull/2558}{\color{blue}demo} om integrering av SonarCloud för statisk kodanalys i GitHub Actions. En \href{https://github.com/KTH/devops-course/pull/2558}{\color{blue}presentation} om ELK-stack och Prometheus för loggning och metrics. Och en interaktiv guide (\href{https://github.com/KTH/devops-course/tree/2024/contributions/executable-tutorial/eggestig-daniellw}{\color{blue} KillerCoda}) om att sätta upp en sida med react-ramverket Gatsby med automatiserad testning och driftsättning med GitHub Actions och GitHub Pages.
+  
+\end{itemize}
+
+
+\textbf{IT-ansvarig – Lund Student Consulting Club} \hfill \textit{Aug 2024 – pågående}
+\begin{itemize}
+  \item Designade och utvecklade en React-webbplats; distribuerad via GitHub Pages med egen domän.
+  
+  \href{https://lundstudentconsultingclub.se}{\color{blue} hemsida}
+\end{itemize}
+
+
+\textbf{Kandidatarbete – Cross-Lingual Transfer (NLP)} \hfill \textit{Jan 2023 – Jun 2023}
+\begin{itemize}
+  \item Kandidatarbetet gick ut på att fine-tunea engelska och flerspråkiga modeller på svenska språkuppgifter för att utvärdera möjligheten för tvärspråklig överföringsinlärning. Minskade prestandaskillnad i F1-score mellan engelsk-språkig och svenskspråkig modell från 19.8 procentenheter till 9.0 procentenheter. Lärde mig hur man förtränar språkmodeller för en viss språkuppgift och hur man utvärderar dess prestanda. 
+
+  \href{https://scholar.google.com/scholar?q=Exploring\%20Cross-Lingual\%20Transfer\%20Learning\%20for\%20Swedish\%20Named\%20Entity\%20Recognition\%3A\%20Fine-tuning\%20of\%20English\%20and\%20Multilingual\%20Pre-trained\%20Models}{\color{blue} rapport}
+\end{itemize}
+
+\textbf{Annoteringsverktyg för spelbilder – Abios} \hfill \textit{Dec 2021 – Maj 2022}
+\begin{itemize}
+  \item Inom ramen för en kurs på KTH fick jag och 6 andra KTH studenter arbeta med att skapa ett webbverktyg i React för att annotera spelbilder med COCO-annoteringar som senare skulle användas för att träna en modell att hämta information ur spelvideor från e-sportevent. Jag hade rollen som kodansvarig. Fick erfarenhet av att jobba agilt med scrum metoden och att jobba efter en specifikation från produktägaren och att anpassa sig efter feedback. 
+
+  \href{https://drive.google.com/file/d/1_XoW6URI-f-ytrCgXgmhUcm-WO-qHdyF/view}{\color{blue} rapport}
+\end{itemize}
+
+\vspace{6pt}
+\hrule
+\vspace{4pt}
+
+% ===== Arbetslivserfarenhet =====
+\section*{Arbetslivserfarenhet}
+
+\textbf{Event- och marknadsföringsmedarbetare} – Berlingo Media \hfill \textit{Jun 2022 – pågående}
+\begin{itemize}
+  \item Fysisk marknadsföring, främst affischering, emellanåt lager och logistik; arbetat i 25+ nordiska städer.
+\end{itemize}
+\vspace{4pt}
+
+% SAI: Remove?
+\textbf{Vaktmästare} – Visättraskolan \hfill \textit{Sommar 2017}
+\begin{itemize}
+  \item Enklare utomhus- och inomhusarbete i skolmiljö.
+\end{itemize}
+\vspace{6pt}
+\hrule
+
+% ===== Språk =====
+\section*{Språk}
+
+% SAI: Possible to compact? Or refactor to something with skills, GitHub, Python, Kubernetes (basic), Docker etc
+\begin{tabular}{l l l}
+Svenska & C2 & Modersmål \\
+Engelska & C2 & Flytande obehindrat \\
+Kinesiska (Mandarin) & B2 & God konversationsförmåga \\
+Franska & A2 & Grundläggande konversationsförmåga från universitetskurs \\
+
+\end{tabular}
+
+\vspace{6pt}
+\hrule
+\vspace{4pt}
+
+
+% ===== Övrigt =====
+\section*{Övrigt}
+B-körkort
+
+\vfill
+
+\end{document}
